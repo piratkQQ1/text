@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анализатор и очиститель текста</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>Анализатор и очиститель текста</h1>
+
+        <section>
+            <h2>Исходный текст</h2>
+
+            <textarea id="sourceText" rows="12"
+                placeholder="Введите текст для анализа..."></textarea>
+
+            <div class="buttons">
+                <button id="testButton">Вставить тестовый текст</button>
+                <button id="findButton">Найти данные</button>
+                <button id="cleanButton">Очистить текст</button>
+            </div>
+        </section>
+
+        <section>
+            <h2>Найденные данные</h2>
+            <div id="results" class="results">
+                <p>Нажмите «Найти данные» для анализа текста.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Очищенный текст</h2>
+            <div id="cleanedText" class="output">
+                Здесь появится очищенный текст.
+            </div>
+            <div id="statistics" class="statistics"></div>
+        </section>
+
+        <section>
+            <h2>Живой поиск</h2>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Введите слово или символ для поиска..."
+            >
+
+            <label class="checkbox">
+                <input type="checkbox" id="caseSensitive">
+                Учитывать регистр
+            </label>
+
+            <p id="matchCount">Найдено совпадений: 0</p>
+
+            <div id="preview" class="preview"></div>
+        </section>
+
+    </main>
+
+</body>
+</html>
